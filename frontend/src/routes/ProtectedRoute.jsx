@@ -1,5 +1,4 @@
-i
-mport { Navigate, Outlet } from 'react-router-dom';
+import { Navigate, Outlet } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 
 // allowedRoles: array of roles permitted here. If omitted, any logged-in

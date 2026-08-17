@@ -525,13 +525,13 @@ export default function Users() {
       {/* ADD USER MODAL */}
       {showAddUser && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 px-4"
-          onClick={() => !creating && setShowAddUser(false)}
-        >
-          <div
-            className="w-full max-w-lg rounded-2xl bg-white shadow-xl"
-            onClick={(e) => e.stopPropagation()}
-          >
+  className="fixed inset-0 z-50 flex items-center justify-center bg-black/40 px-4 py-6"
+  onClick={() => !creating && setShowAddUser(false)}
+>
+  <div
+    className="w-full max-w-lg max-h-[90vh] overflow-y-auto rounded-2xl bg-white shadow-xl"
+    onClick={(e) => e.stopPropagation()}
+  >
 
             {/* Header */}
             <div className="flex items-start justify-between border-b border-slate-200 px-6 py-5">
