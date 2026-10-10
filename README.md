@@ -1,4 +1,4 @@
-# Roxiler Ratings
+# Store Ratings Platform
 
 A full-stack store rating platform with three roles: **Admin, Normal User, and Store Owner**.
 
