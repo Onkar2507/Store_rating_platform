@@ -11,15 +11,14 @@ Users can discover stores and submit ratings from 1 to 5. Store owners can monit
 
 ### Normal User — Store Ratings
 
-![Normal user store ratings](./screenshots/user-stores.png)
 
 ### Admin Dashboard
 
-![Admin dashboard](./screenshots/admin-dashboard.png)
+
 
 ### Store Owner Dashboard
 
-![Store owner dashboard](./screenshots/store-owner-dashboard.png)
+
 
 ## Features
 
