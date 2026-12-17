@@ -8,7 +8,6 @@ Users can discover stores and submit ratings from 1 to 5. Store owners can monit
 
 ### Landing Page
 
-![Roxiler Ratings landing page](./screenshots/landing-page.png)
 
 ### Normal User — Store Ratings
 
